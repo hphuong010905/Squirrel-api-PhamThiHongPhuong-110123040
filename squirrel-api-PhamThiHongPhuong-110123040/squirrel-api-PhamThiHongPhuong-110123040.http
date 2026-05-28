@@ -1,0 +1,6 @@
+@squirrel_api_PhamThiHongPhuong_110123040_HostAddress = http://localhost:5083
+
+GET {{squirrel_api_PhamThiHongPhuong_110123040_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
