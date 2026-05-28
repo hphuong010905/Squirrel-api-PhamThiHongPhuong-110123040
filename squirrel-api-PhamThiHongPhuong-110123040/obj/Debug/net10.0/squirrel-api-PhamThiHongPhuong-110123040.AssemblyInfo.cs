@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("squirrel-api-PhamThiHongPhuong-110123040")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+c5d0f9ef5bc6bdc0e1540619a892deaf039bb64f")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+f56e072c400e33e29022cf577fa6eb078066ce69")]
 [assembly: System.Reflection.AssemblyProductAttribute("squirrel-api-PhamThiHongPhuong-110123040")]
 [assembly: System.Reflection.AssemblyTitleAttribute("squirrel-api-PhamThiHongPhuong-110123040")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
